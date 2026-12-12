@@ -66,6 +66,15 @@ const formHint = document.querySelector('#formHint');
 const formResult = document.querySelector('#formResult');
 const marketIcon = document.querySelector('#marketIcon');
 const recognizedPlatform = document.querySelector('#recognizedPlatform');
+const sendButton = document.querySelector('#sendRequest');
+const changeButton = document.querySelector('#changeUrl');
+const manualEmail = document.querySelector('#manualRequestEmail');
+const emailMessages = {
+  ru: ['Письмо ещё не отправлено. Откройте черновик и нажмите «Отправить» в вашей почте.', 'Открыть черновик письма', 'Отправляем заявку…'],
+  en: ['No email has been sent yet. Open the draft and send it from your email app.', 'Open email draft', 'Submitting your request…'],
+  zh: ['邮件尚未发送。请打开邮件草稿，并在邮件应用中点击发送。', '打开邮件草稿', '正在提交申请…']
+};
+try { localStorage.removeItem('card360:lastRequest'); } catch { /* Storage may be unavailable. */ }
 
 const marketplaces = [
   {name:'Wildberries', hosts:['wildberries.ru','www.wildberries.ru'], validPath:/\/catalog\/\d+\/detail\.aspx|\/catalog\/\d+/i, icon:'WB'},
@@ -76,10 +85,31 @@ function parseMarketplace(value) {
   try { const url = new URL(value.trim()); const marketplace = marketplaces.find((item) => item.hosts.includes(url.hostname.toLowerCase())); if (!marketplace || !marketplace.validPath.test(url.pathname)) return null; return {marketplace, url:url.href}; } catch { return null; }
 }
 
-function setResult(type, message) { formResult.className = `form-result show ${type}`; formResult.textContent = message; }
+function clearResult() {
+  formResult.className = 'form-result';
+  formResult.textContent = '';
+  manualEmail.hidden = true;
+  manualEmail.removeAttribute('href');
+}
+function setResult(type, message) {
+  clearResult();
+  formResult.className = `form-result show ${type}`;
+  formResult.textContent = message;
+}
+
+function resetRequest() {
+  form.reset();
+  currentParsed = null;
+  recognizedPlatform.textContent = '';
+  contactStep.hidden = true;
+  urlStep.hidden = false;
+  urlField.classList.remove('error');
+  marketIcon.textContent = '↗';
+  applyLanguage(currentLanguage);
+}
 
 urlInput.addEventListener('input', () => {
-  urlField.classList.remove('error'); formResult.className = 'form-result';
+  urlField.classList.remove('error'); clearResult();
   const parsed = parseMarketplace(urlInput.value);
   marketIcon.textContent = parsed ? parsed.marketplace.icon : '↗';
   if (parsed) formHint.textContent = currentLanguage === 'zh' ? `已识别 ${parsed.marketplace.name}` : currentLanguage === 'en' ? `${parsed.marketplace.name} link recognized` : `${parsed.marketplace.name}: ссылка распознана`;
@@ -89,31 +119,45 @@ urlInput.addEventListener('input', () => {
 form.addEventListener('submit', (event) => {
   event.preventDefault(); currentParsed = parseMarketplace(urlInput.value);
   if (!currentParsed) { urlField.classList.add('error'); setResult('failure', runtime[currentLanguage].invalid); urlInput.focus(); return; }
-  urlField.classList.remove('error'); urlStep.hidden = true; contactStep.hidden = false; formResult.className = 'form-result';
+  urlField.classList.remove('error'); urlStep.hidden = true; contactStep.hidden = false; clearResult();
   recognizedPlatform.textContent = runtime[currentLanguage].recognized(currentParsed.marketplace.name);
   document.querySelector('#customerName').focus();
 });
 
-document.querySelector('#changeUrl').addEventListener('click', () => { contactStep.hidden = true; urlStep.hidden = false; formResult.className = 'form-result'; urlInput.focus(); });
+changeButton.addEventListener('click', () => { contactStep.hidden = true; urlStep.hidden = false; clearResult(); urlInput.focus(); });
+contactStep.addEventListener('input', () => { if (!sendButton.disabled) clearResult(); });
 
-document.querySelector('#sendRequest').addEventListener('click', async () => {
+sendButton.addEventListener('click', async () => {
+  if (sendButton.disabled || !currentParsed) return;
   const contact = document.querySelector('#customerContact').value.trim();
   if (!contact) { setResult('failure', runtime[currentLanguage].contact); document.querySelector('#customerContact').focus(); return; }
   if (!document.querySelector('#consent').checked) { setResult('failure', runtime[currentLanguage].consent); return; }
   const payload = {productUrl:currentParsed.url, marketplace:currentParsed.marketplace.name, name:document.querySelector('#customerName').value.trim(), contact, language:currentLanguage, createdAt:new Date().toISOString()};
-  localStorage.setItem('card360:lastRequest', JSON.stringify(payload));
   const config = window.SITE_CONFIG || {};
+  const endpoint = config.formEndpoint?.trim();
+  if (!endpoint) {
+    if (!config.email) { setResult('pending', runtime[currentLanguage].missing); return; }
+    const body = encodeURIComponent(`Card 360°\n${payload.marketplace}: ${payload.productUrl}\nName: ${payload.name}\nContact: ${payload.contact}\nLanguage: ${payload.language}`);
+    setResult('pending', emailMessages[currentLanguage][0]);
+    manualEmail.href = `mailto:${config.email}?subject=Card%20360%C2%B0&body=${body}`;
+    manualEmail.textContent = emailMessages[currentLanguage][1];
+    manualEmail.hidden = false;
+    return;
+  }
+  sendButton.disabled = true;
+  changeButton.disabled = true;
+  setResult('pending', emailMessages[currentLanguage][2]);
   try {
-    if (config.formEndpoint) {
-      const response = await fetch(config.formEndpoint, {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(payload)});
-      if (!response.ok) throw new Error('Request failed');
-      setResult('success', runtime[currentLanguage].sent); return;
-    }
-    const text = encodeURIComponent(`Card 360°\n${payload.marketplace}: ${payload.productUrl}\nName: ${payload.name}\nContact: ${payload.contact}\nLanguage: ${payload.language}`);
-    if (config.telegram) { window.open(`https://t.me/${config.telegram.replace('@','')}?text=${text}`, '_blank', 'noopener'); setResult('success', runtime[currentLanguage].sent); return; }
-    if (config.email) { window.location.href = `mailto:${config.email}?subject=Card%20360%C2%B0&body=${text}`; setResult('success', runtime[currentLanguage].sent); return; }
-    setResult('pending', runtime[currentLanguage].missing);
-  } catch { setResult('failure', runtime[currentLanguage].failed); }
+    const response = await fetch(endpoint, {method:'POST', headers:{'Content-Type':'application/json', Accept:'application/json'}, body:JSON.stringify(payload)});
+    if (!response.ok || (await response.json()).ok !== true) throw new Error('Request not confirmed');
+    resetRequest();
+    setResult('success', runtime[currentLanguage].sent);
+  } catch {
+    setResult('failure', runtime[currentLanguage].failed);
+  } finally {
+    sendButton.disabled = false;
+    changeButton.disabled = false;
+  }
 });
 
 document.querySelector('#year').textContent = new Date().getFullYear();

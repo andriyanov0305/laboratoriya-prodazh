@@ -1,15 +1,10 @@
 /*
-  Connect one request channel before publishing the contact form.
-  Priority: formEndpoint -> telegram -> email.
-
-  Examples:
-  formEndpoint: 'https://your-domain.ru/api/requests'
-  telegram: 'your_telegram_username'
-  email: 'hello@example.com'
+  Set formEndpoint to a public form URL (e.g. https://formspree.io/f/FORM_ID).
+  The handler must return HTTP 2xx and JSON {"ok":true} on acceptance.
+  Leave it empty to offer a manual email draft. Do not put secret keys here.
 */
 window.SITE_CONFIG = {
   formEndpoint: '',
-  telegram: '',
   email: 'info@real-plus.org',
   phone: '+7 993 336 03 05'
 };
