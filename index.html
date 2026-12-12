@@ -3,164 +3,236 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="AI-сервис для продавцов Wildberries и Ozon: анализ рынка, стратегия товара, диагностика карточки и готовый комплект из 6–8 продающих слайдов.">
   <meta name="theme-color" content="#081b2d">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Лаборатория продаж — от анализа рынка до сильной карточки">
-  <meta property="og:description" content="Анализируем рынок, конкурентов и покупателей, формируем стратегию и создаём готовую карточку для Wildberries и Ozon.">
-  <meta property="og:url" content="https://andriyanov0305.github.io/laboratoriya-prodazh/">
-  <meta property="og:site_name" content="Лаборатория продаж">
-  <meta property="og:image" content="https://andriyanov0305.github.io/laboratoriya-prodazh/preview.png">
-  <meta property="og:image:secure_url" content="https://andriyanov0305.github.io/laboratoriya-prodazh/preview.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="Лаборатория продаж — от анализа рынка до сильной карточки">
-  <meta property="og:locale" content="ru_RU">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Лаборатория продаж — от анализа рынка до сильной карточки">
-  <meta name="twitter:description" content="Анализ рынка, AI-маркетолог, стратегия и готовый комплект для WB и Ozon.">
-  <meta name="twitter:image" content="https://andriyanov0305.github.io/laboratoriya-prodazh/preview.png">
-  <title>Лаборатория продаж — от анализа рынка до сильной карточки</title>
-  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="./assets/css/styles.css">
-  <script src="./assets/js/app.js" defer></script>
+  <meta name="description" content="Диагностика и усиление карточек товаров для Wildberries и Ozon. Анализ изображений, отзывов, текстов и позиционирования.">
+  <title>Лаборатория продаж — диагностика карточки 360°</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
   <header class="site-header">
-    <a class="brand" href="#top" aria-label="Лаборатория продаж — на главную"><span class="brand-mark" aria-hidden="true"><i></i></span><span>Лаборатория<br>продаж</span></a>
-    <nav aria-label="Основная навигация"><a href="#how">Как работает</a><a href="#services">Услуги</a><a href="#result">Результат</a><a href="#diagnostic">Экспресс-оценка</a></nav>
-    <a class="header-contact" href="#support">Поддержка</a>
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Лаборатория продаж — на главную">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>Лаборатория продаж</span>
+      </a>
+      <nav class="desktop-nav" aria-label="Основная навигация">
+        <a href="#inside">Что проверяем</a>
+        <a href="#result">Что получите</a>
+        <a href="#process">Как работает</a>
+      </nav>
+      <a class="button button-small button-outline" href="#diagnostic">Проверить карточку</a>
+    </div>
   </header>
 
-  <section class="hero" id="top">
-    <div class="hero-copy">
-      <p class="eyebrow">Для продавцов Wildberries и Ozon</p>
-      <h1>От данных о рынке к сильной продающей карточке</h1>
-      <p class="hero-lead">Исследуем категорию, конкурентов и покупателей, формируем стратегию товара и создаём готовый комплект для публикации.</p>
-      <div class="hero-actions"><a class="button button-primary" href="#diagnostic">Получить экспресс-оценку <span>→</span></a><a class="text-link" href="#how">Как работает система</a></div>
-      <p class="hero-note"><span>✓</span> Диагностика, стратегия и карточка под ключ — в одном автоматизированном Pipeline</p>
-    </div>
-    <div class="audit-board" aria-label="Пример аналитики карточки">
-      <div class="board-topline"><div><span class="board-kicker">Пример результата</span><h2>Диагностика карточки</h2></div><span class="status-dot">Исследование завершено</span></div>
-      <div class="metric-row"><article><span>Потенциал</span><strong>78<small>/100</small></strong><b>Высокий</b></article><article><span>Первый слайд</span><strong>64<small>/100</small></strong><b class="amber">Требует внимания</b></article><article><span>Позиционирование</span><strong>82<small>/100</small></strong><b>Сильное</b></article></div>
-      <div class="board-grid">
-        <article class="product-mini"><div class="product-visual"><span>Ваш товар</span><i></i></div><h3>Карточка товара</h3><p>4,8 ★ · 1 256 отзывов</p><strong>2 990 ₽</strong></article>
-        <article class="chart-card"><div class="card-title"><strong>Сравнение с конкурентами</strong><span>7 карточек</span></div><div class="chart" aria-hidden="true"><span class="grid-line l1"></span><span class="grid-line l2"></span><span class="grid-line l3"></span><div class="bar b1"></div><div class="bar b2"></div><div class="bar b3"></div><div class="bar b4"></div><div class="bar b5"></div></div><div class="marketer-note"><span>!</span><p><strong>Вывод маркетолога</strong>Преимущества есть, но они не собраны в понятный покупателю сценарий выбора.</p></div></article>
-        <article class="findings"><strong>Ключевые находки</strong><p><span>01</span> Слабый первый слайд</p><p><span>02</span> Не доказаны преимущества</p><p><span>03</span> Цена не обоснована</p><div class="growth"><span>Потенциал улучшения</span><strong>4 точки роста</strong></div></article>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span></span> Карточка 360° для Wildberries и Ozon</div>
+          <h1>Найдём, почему карточка <em>теряет покупателей</em></h1>
+          <p class="hero-lead">Проверим изображения, тексты, характеристики, отзывы и позиционирование. Покажем, что мешает продажам, и дадим понятный план усиления карточки.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#diagnostic">Начать диагностику</a>
+            <a class="text-link" href="#result">Посмотреть состав отчёта</a>
+          </div>
+          <ul class="hero-proof" aria-label="Преимущества">
+            <li><span>01</span> Только проверенные факты</li>
+            <li><span>02</span> Конкретные исправления</li>
+            <li><span>03</span> Без шаблонных советов</li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal delay-1" aria-label="Пример диагностического отчёта">
+          <div class="report-shell">
+            <div class="report-topbar">
+              <span>КАРТОЧКА 360°</span>
+              <span class="report-status"><i></i> ДИАГНОСТИКА</span>
+            </div>
+            <div class="report-score">
+              <div>
+                <small>Потенциал карточки</small>
+                <strong>74<span>/100</span></strong>
+              </div>
+              <div class="score-ring" aria-hidden="true"><b>74</b></div>
+            </div>
+            <div class="report-divider"></div>
+            <div class="report-findings">
+              <article>
+                <div class="finding-icon warning">!</div>
+                <div><small>Главная потеря</small><strong>Перегружено первое изображение</strong></div>
+              </article>
+              <article>
+                <div class="finding-icon positive">+</div>
+                <div><small>Сильный сигнал</small><strong>Покупатели подтверждают качество</strong></div>
+              </article>
+              <article>
+                <div class="finding-icon action">→</div>
+                <div><small>Первое действие</small><strong>Перестроить логику серии</strong></div>
+              </article>
+            </div>
+          </div>
+          <div class="floating-tag tag-one"><span></span> Данные, а не догадки</div>
+          <div class="floating-tag tag-two">PDF-отчёт</div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="hero-steps" aria-label="Три этапа работы"><article><span>01</span><div><strong>Исследование</strong><p>Рынок, конкуренты, покупатели и товар</p></div></article><i>→</i><article><span>02</span><div><strong>Стратегия</strong><p>Позиционирование и психология выбора</p></div></article><i>→</i><article><span>03</span><div><strong>Реализация</strong><p>Тексты, 6–8 слайдов и готовый комплект</p></div></article></section>
-
-  <section class="statement section" id="how"><div class="section-label">Не генератор картинок</div><div><h2>Сначала понять рынок.<br>Потом создавать карточку.</h2><p>«Лаборатория продаж» связывает данные конкурентов, реальные потребности покупателей, информацию о товаре и проверенные маркетинговые методы. Каждый важный вывод опирается на исследование — только после этого формируются позиционирование, тексты и визуальные материалы.</p></div></section>
-
-  <section class="analysis-section section">
-    <div class="section-heading"><div><span class="section-label">Что исследуем</span><h2>Карточка как система продаж</h2></div><p>Проверяем не отдельную картинку, а всю логику выбора товара покупателем.</p></div>
-    <div class="analysis-grid">
-      <article><span>01</span><h3>Рынок и конкуренты</h3><p>Лидеры категории, цены, характеристики, содержание карточек и стандарты рынка.</p></article>
-      <article><span>02</span><h3>Потребности покупателей</h3><p>Мотивы выбора, сомнения, важные свойства и аргументы, которым покупатель верит.</p></article>
-      <article><span>03</span><h3>Позиционирование</h3><p>Причины выбрать товар, возможности отстройки и роль продукта в своей категории.</p></article>
-      <article><span>04</span><h3>SEO и содержание</h3><p>Название, описание, характеристики, смысловая полнота и поисковые формулировки.</p></article>
-      <article><span>05</span><h3>Визуальная стратегия</h3><p>Первый слайд, порядок аргументов, читаемость, доказательства и целостность серии.</p></article>
-      <article><span>06</span><h3>Готовность к продаже</h3><p>Риски несоответствия, пробелы в доказательствах и приоритетный план улучшений.</p></article>
-    </div>
-  </section>
-
-  <section class="services-section section" id="services">
-    <div class="section-heading"><div><span class="section-label">Выберите задачу</span><h2>Три уровня работы с товаром</h2></div><p>От проверки действующей карточки до полного создания коммерческой серии.</p></div>
-    <div class="service-grid">
-      <article><span class="service-number">01</span><p class="service-type">Действующая карточка</p><h3>Аудит карточки</h3><p>Находим, где карточка теряет покупателя, сравниваем её с конкурентами и формируем приоритетный план исправлений.</p><ul><li>ошибки и точки роста</li><li>сравнение с лидерами</li><li>вывод маркетолога</li><li>план изменений</li></ul></article>
-      <article><span class="service-number">02</span><p class="service-type">Товар и рынок</p><h3>Стратегия товара</h3><p>Исследуем категорию, покупателей и конкурентов, определяем позиционирование и строим стратегию продажи товара.</p><ul><li>картина рынка</li><li>боли и критерии выбора</li><li>позиционирование</li><li>структура будущей карточки</li></ul></article>
-      <article class="service-featured"><span class="service-number">03</span><p class="service-type">Полный цикл</p><h3>Карточка под ключ</h3><p>Превращаем исследование и стратегию в тексты, визуальную концепцию и связанный комплект из 6–8 изображений.</p><ul><li>стратегия и тексты</li><li>6–8 коммерческих слайдов</li><li>клиентский отчёт</li><li>комплект для WB/Ozon</li></ul></article>
-    </div>
-    <p class="service-note">В коммерческой версии будут доступны подписки и пакетная работа с несколькими SKU.</p>
-  </section>
-
-  <section class="persuasion-section section">
-    <div class="section-heading">
-      <div>
-        <span class="section-label">AI-маркетолог</span>
-        <h2>Как анализ превращается в сильную карточку</h2>
+    <section class="diagnostic-section" id="diagnostic">
+      <div class="container diagnostic-wrap reveal">
+        <div class="diagnostic-copy">
+          <div class="section-kicker">Начните со ссылки</div>
+          <h2>Проверьте свою карточку</h2>
+          <p>Вставьте ссылку на товар. Мы определим площадку и подготовим заявку на полную диагностику.</p>
+        </div>
+        <form class="diagnostic-form" id="diagnosticForm" novalidate>
+          <label for="productUrl">Ссылка на товар Wildberries или Ozon</label>
+          <div class="url-field" id="urlField">
+            <span class="market-icon" id="marketIcon" aria-hidden="true">↗</span>
+            <input id="productUrl" name="productUrl" type="url" inputmode="url" autocomplete="url" placeholder="https://www.wildberries.ru/catalog/..." required>
+            <button class="button button-primary" type="submit">Проверить ссылку</button>
+          </div>
+          <div class="form-meta">
+            <span id="formHint">Поддерживаются ссылки Wildberries и Ozon</span>
+            <span>Данные не публикуются</span>
+          </div>
+          <div class="form-result" id="formResult" role="status" aria-live="polite"></div>
+        </form>
       </div>
-      <p>Маркетинговые практики и психология выбора покупателя переводятся в конкретные решения для вашего товара.</p>
+    </section>
+
+    <section class="trust-strip" aria-label="Что входит в анализ">
+      <div class="container trust-grid">
+        <span>Изображения</span><i></i><span>Отзывы</span><i></i><span>Тексты</span><i></i><span>Характеристики</span><i></i><span>Позиционирование</span>
+      </div>
+    </section>
+
+    <section class="section" id="inside">
+      <div class="container">
+        <div class="section-heading reveal">
+          <div>
+            <div class="section-kicker">Полная картина</div>
+            <h2>Что именно мы проверяем</h2>
+          </div>
+          <p>Разбираем карточку глазами покупателя и сверяем каждое обещание с характеристиками и реальными отзывами.</p>
+        </div>
+
+        <div class="analysis-grid">
+          <article class="analysis-card featured reveal">
+            <div class="card-index">01</div>
+            <div class="card-symbol image-symbol" aria-hidden="true"><span></span></div>
+            <h3>Визуальная серия</h3>
+            <p>Проверяем главное изображение, последовательность, перегруз, читаемость и роль каждого изображения.</p>
+            <ul><li>Что убрать</li><li>Что показать крупнее</li><li>Как выстроить порядок</li></ul>
+          </article>
+          <article class="analysis-card reveal delay-1">
+            <div class="card-index">02</div>
+            <div class="card-symbol quote-symbol" aria-hidden="true">“</div>
+            <h3>Голос покупателей</h3>
+            <p>Выделяем подтверждённые преимущества, причины недовольства и реальные сомнения перед покупкой.</p>
+          </article>
+          <article class="analysis-card reveal delay-2">
+            <div class="card-index">03</div>
+            <div class="card-symbol text-symbol" aria-hidden="true">Aa</div>
+            <h3>Тексты и язык</h3>
+            <p>Находим неясные формулировки, ошибки локализации, SEO-переспам и обещания без доказательств.</p>
+          </article>
+          <article class="analysis-card reveal">
+            <div class="card-index">04</div>
+            <div class="card-symbol target-symbol" aria-hidden="true"><i></i></div>
+            <h3>Позиционирование</h3>
+            <p>Определяем, кому нужен товар, какую ценность показать первой и чем карточка должна убеждать.</p>
+          </article>
+          <article class="analysis-card reveal delay-1">
+            <div class="card-index">05</div>
+            <div class="card-symbol shield-symbol" aria-hidden="true">✓</div>
+            <h3>Доказательства</h3>
+            <p>Отделяем проверенные факты от рекламных заявлений, которые могут снизить доверие покупателя.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section result-section" id="result">
+      <div class="container result-grid">
+        <div class="result-sticky reveal">
+          <div class="section-kicker light">Результат</div>
+          <h2>Не просто аудит.<br><em>План сильной карточки.</em></h2>
+          <p>Получаете конкретный документ, с которым можно сразу работать самостоятельно или передать дизайнеру, копирайтеру и менеджеру маркетплейса.</p>
+          <a class="button button-lime" href="#diagnostic">Получить диагностику</a>
+        </div>
+        <div class="result-list">
+          <article class="result-item reveal"><span>01</span><div><h3>Честный диагноз</h3><p>Что уже работает, где карточка теряет внимание и какие проблемы важнее исправить первыми.</p></div></article>
+          <article class="result-item reveal"><span>02</span><div><h3>Разбор каждого изображения</h3><p>Миниатюра, задача изображения, что помогает, что мешает и какое изменение требуется.</p></div></article>
+          <article class="result-item reveal"><span>03</span><div><h3>Новая логика серии</h3><p>Последовательность изображений от первого контакта с товаром до снятия сомнений перед покупкой.</p></div></article>
+          <article class="result-item reveal"><span>04</span><div><h3>Работа с отзывами</h3><p>Сильные сигналы, проблемные темы, примеры ответов и ограничения рекламных обещаний.</p></div></article>
+          <article class="result-item reveal"><span>05</span><div><h3>Приоритетный план</h3><p>Понятный порядок действий: что исправить сейчас, что усилить после и что не заявлять без подтверждений.</p></div></article>
+          <article class="result-item result-download reveal"><span>PDF</span><div><h3>Готовый отчёт Card 360°</h3><p>Структурированный PDF с выводами, доказательствами и конкретными решениями.</p></div><b>14+ страниц</b></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-heading compact reveal">
+          <div><div class="section-kicker">Простой процесс</div><h2>От ссылки до плана действий</h2></div>
+        </div>
+        <div class="process-line">
+          <article class="process-step reveal"><span>1</span><h3>Вы даёте ссылку</h3><p>Wildberries или Ozon. Никаких таблиц и долгих анкет.</p></article>
+          <article class="process-step reveal delay-1"><span>2</span><h3>Мы собираем факты</h3><p>Изображения, характеристики, отзывы и данные карточки.</p></article>
+          <article class="process-step reveal delay-2"><span>3</span><h3>Находим потери</h3><p>Сопоставляем обещания продавца с тем, что видит покупатель.</p></article>
+          <article class="process-step reveal"><span>4</span><h3>Вы получаете отчёт</h3><p>Диагноз, рекомендации и план усиления карточки.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section audience-section">
+      <div class="container audience-grid">
+        <div class="audience-copy reveal">
+          <div class="section-kicker light">Для продавцов из любой страны</div>
+          <h2>Русская локализация, которой доверяют</h2>
+          <p>Отдельно проверяем язык карточки: грамматику, естественность формулировок, машинный перевод и соответствие требованиям российского покупателя.</p>
+        </div>
+        <div class="language-card reveal delay-1">
+          <small>ПРИМЕР ИСПРАВЛЕНИЯ</small>
+          <div class="language-row bad"><span>Было</span><p>Главный изображение перегружен</p></div>
+          <div class="language-row good"><span>Стало</span><p>Главное изображение перегружено</p></div>
+          <div class="language-note"><i></i><p>Исправляем не только слова, но и смысл всей рекомендации.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section next-section">
+      <div class="container next-card reveal">
+        <div>
+          <div class="section-kicker">Следующий этап</div>
+          <h2>Сначала диагноз.<br>Потом — новая карточка.</h2>
+        </div>
+        <p>После диагностики можно перейти к реализации: подготовить тексты, техническое задание и новую визуальную серию. Но сначала мы выясняем, что действительно нужно изменить.</p>
+      </div>
+    </section>
+
+    <section class="final-cta">
+      <div class="container final-inner reveal">
+        <div class="final-mark" aria-hidden="true"><i></i><i></i><i></i></div>
+        <div>
+          <div class="section-kicker light">Лаборатория продаж</div>
+          <h2>Узнайте, что мешает<br>вашей карточке продавать</h2>
+        </div>
+        <a class="button button-lime" href="#diagnostic">Вставить ссылку</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Лаборатория продаж</span></a>
+      <p>Карточка 360° · Диагностика и усиление карточек товаров</p>
+      <p>© <span id="year"></span></p>
     </div>
+  </footer>
 
-    <p class="marketer-intro">AI-маркетолог изучает, почему покупатели выбирают товары в категории, какие у них есть сомнения и что предлагают конкуренты. Затем определяет, какие преимущества вашего товара действительно важны, чем их подтвердить и как последовательно показать это в карточке.</p>
-
-    <div class="marketer-steps" aria-label="Как работает AI-маркетолог">
-      <article>
-        <span>01</span>
-        <strong>Понимает покупателя</strong>
-        <p>Определяет, что важно при выборе, какие вопросы, страхи и ожидания повторяются в категории.</p>
-      </article>
-      <article>
-        <span>02</span>
-        <strong>Находит сильные стороны товара</strong>
-        <p>Выделяет преимущества, которые действительно отличают товар и имеют значение для покупателя.</p>
-      </article>
-      <article>
-        <span>03</span>
-        <strong>Выбирает главные аргументы</strong>
-        <p>Решает, что показать первым, что объяснить дальше и какие сомнения необходимо снять.</p>
-      </article>
-      <article>
-        <span>04</span>
-        <strong>Проверяет доказательства</strong>
-        <p>Связывает обещания с характеристиками, фактами, комплектацией и реальными свойствами товара.</p>
-      </article>
-      <article>
-        <span>05</span>
-        <strong>Строит карточку</strong>
-        <p>Распределяет смыслы по 6–8 слайдам и передаёт задачу копирайтеру и визуальному Pipeline.</p>
-      </article>
-    </div>
-
-    <p class="marketer-note-wide"><strong>Принцип системы:</strong> без вымышленных отзывов, ложного дефицита и недоказанных преимуществ.</p>
-  </section>
-
-  <section class="deliverables section" id="result">
-    <div class="section-heading inverse"><div><span class="section-label">Результат работы</span><h2>От данных до готовой карточки</h2></div><p>Состав результата зависит от выбранной услуги. Максимальный пакет включает весь путь.</p></div>
-    <div class="deliverable-list">
-      <article><span>01</span><h3>Исследование категории</h3><p>Сравнение лидеров, характеристик, цен, визуальных решений и содержания карточек.</p><i>→</i></article>
-      <article><span>02</span><h3>Вывод маркетолога</h3><p>Потребности покупателей, стандарты категории, точки отстройки и приоритеты роста.</p><i>→</i></article>
-      <article><span>03</span><h3>Стратегия карточки</h3><p>Позиционирование, аргументы, SEO, структура контента и сценарий продажи.</p><i>→</i></article>
-      <article><span>04</span><h3>Готовая реализация</h3><p>Тексты и связанный комплект из 6–8 изображений, подготовленный к публикации.</p><i>→</i></article>
-    </div>
-    <p class="timing-note"><strong>Цель коммерческой версии:</strong> автоматический аналитический отчёт за 15–20 минут, полный комплект карточки — ориентировочно в течение часа. Сроки подтверждаются на пилотных запусках.</p>
-  </section>
-
-  <section class="automation-section section">
-    <div class="section-heading"><div><span class="section-label">Автоматический сервис</span><h2>Без обязательного звонка и ожидания менеджера</h2></div><p>Основной результат формирует система. Человек подключается только к поддержке и нестандартным задачам.</p></div>
-    <div class="automation-flow"><article><span>01</span><strong>Выберите услугу</strong><p>Аудит, стратегия или карточка под ключ.</p></article><article><span>02</span><strong>Передайте данные</strong><p>Ссылка, информация о товаре и реальные фотографии.</p></article><article><span>03</span><strong>Запустите Pipeline</strong><p>Система автоматически проводит анализ и формирует результат.</p></article><article><span>04</span><strong>Получите материалы</strong><p>Отчёт, стратегия и готовые файлы — в зависимости от услуги.</p></article></div>
-  </section>
-
-  <section class="quiz-section section" id="diagnostic">
-    <div class="quiz-intro"><span class="section-label">Бесплатная экспресс-оценка</span><h2>Проверьте готовность карточки за 2 минуты</h2><p>Ответьте на 6 вопросов. Получите предварительную оценку и три направления, которые стоит проверить в первую очередь.</p><div class="quiz-promise"><strong>Важно</strong><p>Это не исследование рынка и не платный аудит. Итог квиза — предварительная автоматическая оценка по вашим ответам.</p></div></div>
-    <div class="quiz-card" id="quiz-card" aria-live="polite"></div>
-  </section>
-
-  <section class="privacy-section section" id="privacy"><details><summary>Что происходит с данными экспресс-оценки?<span>+</span></summary><div><p>Ответы используются браузером только для расчёта предварительного результата и не отправляются Олегу Андриянову или другим получателям. Для полноценной коммерческой услуги будет предусмотрен отдельный защищённый сценарий передачи данных и получения результата.</p><p>Форма связи используется только для поддержки, вопросов по оплате, партнёрства, корпоративных запросов и сообщений об ошибках сервиса.</p></div></details></section>
-
-  <section class="owner-section section"><div><span class="section-label">О проекте</span><h2>Разрабатывается на реальном Pipeline</h2></div><div class="owner-copy"><p>Проект создаёт Олег Андриянов — предприниматель и AI-интегратор. Система уже включает сбор данных Research Browser, аналитический Pipeline Research Analyzer, Product Intelligence, CardSpecification и AI-копирайтер.</p><p>Следующий этап — завершение визуального производства, клиентского отчёта и автоматического пользовательского сценария. Коммерческая версия будет выдавать основной результат без обязательного участия специалиста.</p></div></section>
-
-  <section class="faq section"><div class="section-heading"><div><span class="section-label">Вопросы</span><h2>Коротко о главном</h2></div></div><div class="faq-list">
-    <details><summary>Это уже готовый коммерческий сервис?<span>+</span></summary><p>Нет. «Лаборатория продаж» находится в активной разработке. Сейчас тестируются аналитический Pipeline, качество выводов, тексты и будущий автоматический пользовательский сценарий.</p></details>
-    <details><summary>Чем аудит отличается от стратегии товара?<span>+</span></summary><p>Аудит показывает, где действующая карточка теряет покупателя. Стратегия товара исследует рынок и определяет, как товару лучше продаваться, какое позиционирование выбрать и как построить будущую карточку.</p></details>
-    <details><summary>Чем это отличается от обычной генерации карточек?<span>+</span></summary><p>Система сначала исследует рынок, товар и поведение покупателей, формирует доказательное заключение маркетолога и стратегию. Тексты и изображения создаются уже на их основе.</p></details>
-    <details><summary>Что делает AI-маркетолог?<span>+</span></summary><p>Он изучает критерии выбора и сомнения покупателей, находит сильные стороны товара, выбирает главные аргументы, проверяет их доказательствами и распределяет смыслы по будущим слайдам карточки.</p></details>
-    <details><summary>Нужно ли общаться с менеджером?<span>+</span></summary><p>Нет. Основные услуги будут выполняться автоматически. Человек подключается только к поддержке, корпоративным заказам и нестандартным ситуациям.</p></details>
-    <details><summary>Как карточка может повлиять на продажи?<span>+</span></summary><p>Сильная карточка помогает превратить больше просмотров в заказы: покупатель быстрее понимает ценность товара, видит преимущества и получает ответы на основные вопросы. При этом на общий объём продаж также влияют цена, рейтинг, реклама, логистика и качество самого товара.</p></details>
-    <details><summary>Какие данные нужны для полного исследования?<span>+</span></summary><p>Ссылка или артикул карточки, информация о товаре и 1–5 реальных фотографий. Дополнительные метрики продавца повышают точность рекомендаций, но не обязательны для первичного исследования.</p></details>
-  </div></section>
-
-  <section class="support-section section" id="support"><div><span class="section-label">Связаться с командой</span><h2>Поддержка и партнёрство</h2></div><div class="support-copy"><p>Обратная связь нужна для технической поддержки, вопросов по оплате, партнёрства, корпоративных тарифов и работы с большими каталогами.</p><div class="support-links"><a href="mailto:andriyanov82@yandex.ru">andriyanov82@yandex.ru</a><a href="tel:+79154289068">+7 915 428-90-68</a></div></div></section>
-
-  <section class="final-cta"><p class="eyebrow">Начните с быстрой проверки</p><h2>Получите автоматическую экспресс-оценку и узнайте, что проверить первым</h2><a class="button button-primary" href="#diagnostic">Пройти экспресс-оценку <span>→</span></a></section>
-
-  <footer><a class="brand footer-brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i></span><span>Лаборатория<br>продаж</span></a><div><a href="tel:+79154289068">+7 915 428-90-68</a><a href="mailto:andriyanov82@yandex.ru">andriyanov82@yandex.ru</a><a href="#privacy">Обработка данных</a></div><p>Россия · © 2026 Олег Андриянов<br>Проект в активной разработке</p></footer>
-</main>
+  <script src="script.js"></script>
 </body>
 </html>
