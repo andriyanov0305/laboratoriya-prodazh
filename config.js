@@ -4,7 +4,7 @@
   Leave it empty to offer a manual email draft. Do not put secret keys here.
 */
 window.SITE_CONFIG = {
-  formEndpoint: '',
+  formEndpoint: 'https://formspree.io/f/xrpkpjbr',
   email: 'info@real-plus.org',
   phone: '+7 993 336 03 05'
 };
