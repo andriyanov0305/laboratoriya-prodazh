@@ -11,66 +11,47 @@
 <body>
   <header class="site-header">
     <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="Лаборатория продаж — на главную">
+      <a class="brand" href="./" aria-label="Лаборатория продаж — на главную">
         <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
-        <span>Лаборатория продаж</span>
+        <span data-i18n="brand">Лаборатория продаж</span>
       </a>
       <nav class="desktop-nav" aria-label="Основная навигация">
-        <a href="#inside">Что проверяем</a>
-        <a href="#result">Что получите</a>
-        <a href="#process">Как работает</a>
+        <a href="#inside" data-i18n="navAnalysis">Что проверяем</a>
+        <a href="#result" data-i18n="navResult">Что получите</a>
+        <a href="#process" data-i18n="navProcess">Как работает</a>
+        <a href="#faq" data-i18n="navFaq">Вопросы</a>
       </nav>
-      <a class="button button-small button-outline" href="#diagnostic">Проверить карточку</a>
+      <div class="header-actions">
+        <div class="language-switcher" aria-label="Language">
+          <button type="button" class="lang-button active" data-lang="ru">RU</button>
+          <button type="button" class="lang-button" data-lang="zh">中文</button>
+          <button type="button" class="lang-button" data-lang="en">EN</button>
+        </div>
+        <a class="button button-small button-outline header-cta" href="#diagnostic" data-i18n="navCta">Проверить карточку</a>
+      </div>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="hero-glow hero-glow-one"></div>
-      <div class="hero-glow hero-glow-two"></div>
+      <div class="hero-glow hero-glow-one"></div><div class="hero-glow hero-glow-two"></div>
       <div class="container hero-grid">
         <div class="hero-copy reveal">
-          <div class="eyebrow"><span></span> Карточка 360° для Wildberries и Ozon</div>
-          <h1>Найдём, почему карточка <em>теряет покупателей</em></h1>
-          <p class="hero-lead">Проверим изображения, тексты, характеристики, отзывы и позиционирование. Покажем, что мешает продажам, и дадим понятный план усиления карточки.</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#diagnostic">Начать диагностику</a>
-            <a class="text-link" href="#result">Посмотреть состав отчёта</a>
-          </div>
-          <ul class="hero-proof" aria-label="Преимущества">
-            <li><span>01</span> Только проверенные факты</li>
-            <li><span>02</span> Конкретные исправления</li>
-            <li><span>03</span> Без шаблонных советов</li>
-          </ul>
+          <div class="eyebrow"><span></span><b data-i18n="eyebrow">Карточка 360° для Wildberries и Ozon</b></div>
+          <h1 data-i18n-html="heroTitle">Найдём, почему карточка <em>теряет покупателей</em></h1>
+          <p class="hero-lead" data-i18n="heroLead">Проверим изображения, тексты, характеристики, отзывы и позиционирование. Покажем, что мешает продажам, и дадим понятный план усиления карточки.</p>
+          <div class="hero-actions"><a class="button button-primary" href="#diagnostic" data-i18n="heroCta">Начать диагностику</a><a class="text-link" href="sample-report.pdf" target="_blank" rel="noopener" data-i18n="sampleCta">Посмотреть пример PDF</a></div>
+          <ul class="hero-proof" aria-label="Преимущества"><li><span>01</span><b data-i18n="proof1">Только проверенные факты</b></li><li><span>02</span><b data-i18n="proof2">Конкретные исправления</b></li><li><span>03</span><b data-i18n="proof3">Без шаблонных советов</b></li></ul>
         </div>
-
         <div class="hero-visual reveal delay-1" aria-label="Пример диагностического отчёта">
           <div class="report-shell">
-            <div class="report-topbar">
-              <span>КАРТОЧКА 360°</span>
-              <span class="report-status"><i></i> ДИАГНОСТИКА</span>
-            </div>
-            <div class="report-score">
-              <div>
-                <small>Потенциал карточки</small>
-                <strong>74<span>/100</span></strong>
-              </div>
-              <div class="score-ring" aria-hidden="true"><b>74</b></div>
-            </div>
+            <div class="report-topbar"><span data-i18n="reportName">КАРТОЧКА 360°</span><span class="report-status"><i></i><b data-i18n="reportMode">ДИАГНОСТИКА</b></span></div>
+            <div class="report-score report-verdict"><div><small data-i18n="reportStatusLabel">Статус карточки</small><strong data-i18n="reportStatus">Требует усиления</strong></div><div class="status-mark" aria-hidden="true">!</div></div>
             <div class="report-divider"></div>
             <div class="report-findings">
-              <article>
-                <div class="finding-icon warning">!</div>
-                <div><small>Главная потеря</small><strong>Перегружено первое изображение</strong></div>
-              </article>
-              <article>
-                <div class="finding-icon positive">+</div>
-                <div><small>Сильный сигнал</small><strong>Покупатели подтверждают качество</strong></div>
-              </article>
-              <article>
-                <div class="finding-icon action">→</div>
-                <div><small>Первое действие</small><strong>Перестроить логику серии</strong></div>
-              </article>
+              <article><div class="finding-icon warning">!</div><div><small data-i18n="lossLabel">Главная потеря</small><strong data-i18n="lossText">Перегружено первое изображение</strong></div></article>
+              <article><div class="finding-icon positive">+</div><div><small data-i18n="signalLabel">Сильный сигнал</small><strong data-i18n="signalText">Покупатели подтверждают качество</strong></div></article>
+              <article><div class="finding-icon action">→</div><div><small data-i18n="actionLabel">Первое действие</small><strong data-i18n="actionText">Перестроить логику серии</strong></div></article>
             </div>
           </div>
         </div>
@@ -79,158 +60,80 @@
 
     <section class="diagnostic-section" id="diagnostic">
       <div class="container diagnostic-wrap reveal">
-        <div class="diagnostic-copy">
-          <div class="section-kicker">Начните со ссылки</div>
-          <h2>Проверьте свою карточку</h2>
-          <p>Вставьте ссылку на товар. Мы определим площадку и подготовим заявку на полную диагностику.</p>
-        </div>
+        <div class="diagnostic-copy"><div class="section-kicker" data-i18n="formKicker">Начните со ссылки</div><h2 data-i18n="formTitle">Проверьте свою карточку</h2><p data-i18n="formText">Вставьте ссылку на товар. Мы определим площадку и проверим, можно ли собрать данные для полной диагностики.</p></div>
         <form class="diagnostic-form" id="diagnosticForm" novalidate>
-          <label for="productUrl">Ссылка на товар Wildberries или Ozon</label>
-          <div class="url-field" id="urlField">
-            <span class="market-icon" id="marketIcon" aria-hidden="true">↗</span>
-            <input id="productUrl" name="productUrl" type="url" inputmode="url" autocomplete="url" placeholder="https://www.wildberries.ru/catalog/..." required>
-            <button class="button button-primary" type="submit">Проверить ссылку</button>
+          <div class="form-step" id="urlStep">
+            <label for="productUrl" data-i18n="urlLabel">Ссылка на товар Wildberries или Ozon</label>
+            <div class="url-field" id="urlField"><span class="market-icon" id="marketIcon" aria-hidden="true">↗</span><input id="productUrl" name="productUrl" type="url" inputmode="url" autocomplete="url" data-i18n-placeholder="urlPlaceholder" placeholder="https://www.wildberries.ru/catalog/..." required><button class="button button-primary" type="submit" data-i18n="checkLink">Проверить ссылку</button></div>
+            <div class="form-meta"><span id="formHint" data-i18n="supported">Поддерживаются ссылки Wildberries и Ozon</span><span data-i18n="private">Данные не публикуются</span></div>
           </div>
-          <div class="form-meta">
-            <span id="formHint">Поддерживаются ссылки Wildberries и Ozon</span>
-            <span>Данные не публикуются</span>
+          <div class="contact-step" id="contactStep" hidden>
+            <div class="recognized" id="recognizedPlatform"></div>
+            <div class="contact-grid">
+              <label><span data-i18n="nameLabel">Ваше имя</span><input id="customerName" name="customerName" type="text" autocomplete="name" data-i18n-placeholder="namePlaceholder" placeholder="Как к вам обращаться"></label>
+              <label><span data-i18n="contactLabel">Telegram, WeChat, email или телефон</span><input id="customerContact" name="customerContact" type="text" autocomplete="email" data-i18n-placeholder="contactPlaceholder" placeholder="Удобный контакт для ответа" required></label>
+            </div>
+            <label class="consent-row"><input id="consent" type="checkbox" required><span data-i18n-html="consent">Согласен с <a href="privacy.html" target="_blank">политикой обработки данных</a></span></label>
+            <div class="contact-actions"><button class="button button-primary" type="button" id="sendRequest" data-i18n="sendRequest">Отправить заявку</button><button class="text-button" type="button" id="changeUrl" data-i18n="changeUrl">Изменить ссылку</button></div>
           </div>
           <div class="form-result" id="formResult" role="status" aria-live="polite"></div>
         </form>
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Что входит в анализ">
-      <div class="container trust-grid">
-        <span>Изображения</span><i></i><span>Отзывы</span><i></i><span>Тексты</span><i></i><span>Характеристики</span><i></i><span>Позиционирование</span>
-      </div>
-    </section>
+    <section class="trust-strip" aria-label="Что входит в анализ"><div class="container trust-grid"><span data-i18n="trustImages">Изображения</span><i></i><span data-i18n="trustReviews">Отзывы</span><i></i><span data-i18n="trustTexts">Тексты</span><i></i><span data-i18n="trustSpecs">Характеристики</span><i></i><span data-i18n="trustPosition">Позиционирование</span></div></section>
 
-    <section class="section" id="inside">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div>
-            <div class="section-kicker">Полная картина</div>
-            <h2>Что именно мы проверяем</h2>
-          </div>
-          <p>Разбираем карточку глазами покупателя и сверяем каждое обещание с характеристиками и реальными отзывами.</p>
-        </div>
+    <section class="section facts-section" aria-label="Условия диагностики"><div class="container facts-grid">
+      <article class="fact-card reveal"><span>01</span><h3 data-i18n="factPublicTitle">Только открытые данные</h3><p data-i18n="factPublicText">Не просим пароль и доступ к кабинету продавца.</p></article>
+      <article class="fact-card reveal delay-1"><span>02</span><h3 data-i18n="factFormatTitle">Понятный формат</h3><p data-i18n="factFormatText">PDF-отчёт, рекомендации и порядок действий.</p></article>
+      <article class="fact-card reveal delay-2"><span>03</span><h3 data-i18n="factTimeTitle">Срок заранее</h3><p data-i18n="factTimeText">Сообщаем срок до начала работы после проверки объёма данных.</p></article>
+      <article class="fact-card reveal"><span>04</span><h3 data-i18n="factSafeTitle">Без изменений без согласия</h3><p data-i18n="factSafeText">Ничего не меняем в карточке самостоятельно.</p></article>
+    </div></section>
 
-        <div class="analysis-grid">
-          <article class="analysis-card featured reveal">
-            <div class="card-index">01</div>
-            <div class="card-symbol image-symbol" aria-hidden="true"><span></span></div>
-            <h3>Визуальная серия</h3>
-            <p>Проверяем главное изображение, последовательность, перегруз, читаемость и роль каждого изображения.</p>
-            <ul><li>Что убрать</li><li>Что показать крупнее</li><li>Как выстроить порядок</li></ul>
-          </article>
-          <article class="analysis-card reveal delay-1">
-            <div class="card-index">02</div>
-            <div class="card-symbol quote-symbol" aria-hidden="true">“</div>
-            <h3>Голос покупателей</h3>
-            <p>Выделяем подтверждённые преимущества, причины недовольства и реальные сомнения перед покупкой.</p>
-          </article>
-          <article class="analysis-card reveal delay-2">
-            <div class="card-index">03</div>
-            <div class="card-symbol text-symbol" aria-hidden="true">Aa</div>
-            <h3>Тексты и язык</h3>
-            <p>Находим неясные формулировки, ошибки локализации, SEO-переспам и обещания без доказательств.</p>
-          </article>
-          <article class="analysis-card reveal">
-            <div class="card-index">04</div>
-            <div class="card-symbol target-symbol" aria-hidden="true"><i></i></div>
-            <h3>Позиционирование</h3>
-            <p>Определяем, кому нужен товар, какую ценность показать первой и чем карточка должна убеждать.</p>
-          </article>
-          <article class="analysis-card reveal delay-1">
-            <div class="card-index">05</div>
-            <div class="card-symbol shield-symbol" aria-hidden="true">✓</div>
-            <h3>Доказательства</h3>
-            <p>Отделяем проверенные факты от рекламных заявлений, которые могут снизить доверие покупателя.</p>
-          </article>
-        </div>
+    <section class="section" id="inside"><div class="container">
+      <div class="section-heading reveal"><div><div class="section-kicker" data-i18n="insideKicker">Полная картина</div><h2 data-i18n="insideTitle">Что именно мы проверяем</h2></div><p data-i18n="insideText">Разбираем карточку глазами покупателя и сверяем каждое обещание с характеристиками и реальными отзывами.</p></div>
+      <div class="analysis-grid">
+        <article class="analysis-card featured reveal"><div class="card-index">01</div><div class="card-symbol image-symbol" aria-hidden="true"><span></span></div><h3 data-i18n="cardVisualTitle">Визуальная серия</h3><p data-i18n="cardVisualText">Проверяем главное изображение, последовательность, перегруз, читаемость и роль каждого изображения.</p><ul><li data-i18n="visualTag1">Что убрать</li><li data-i18n="visualTag2">Что показать крупнее</li><li data-i18n="visualTag3">Как выстроить порядок</li></ul></article>
+        <article class="analysis-card reveal delay-1"><div class="card-index">02</div><div class="card-symbol quote-symbol" aria-hidden="true">“</div><h3 data-i18n="cardReviewsTitle">Голос покупателей</h3><p data-i18n="cardReviewsText">Выделяем подтверждённые преимущества, причины недовольства и реальные сомнения перед покупкой.</p></article>
+        <article class="analysis-card reveal delay-2"><div class="card-index">03</div><div class="card-symbol text-symbol" aria-hidden="true">Aa</div><h3 data-i18n="cardLanguageTitle">Тексты и язык</h3><p data-i18n="cardLanguageText">Находим неясные формулировки, ошибки локализации, SEO-переспам и обещания без доказательств.</p></article>
+        <article class="analysis-card reveal"><div class="card-index">04</div><div class="card-symbol target-symbol" aria-hidden="true"><i></i></div><h3 data-i18n="cardPositionTitle">Позиционирование</h3><p data-i18n="cardPositionText">Определяем, кому нужен товар, какую ценность показать первой и чем карточка должна убеждать.</p></article>
+        <article class="analysis-card reveal delay-1"><div class="card-index">05</div><div class="card-symbol shield-symbol" aria-hidden="true">✓</div><h3 data-i18n="cardEvidenceTitle">Доказательства</h3><p data-i18n="cardEvidenceText">Отделяем проверенные факты от рекламных заявлений, которые могут снизить доверие покупателя.</p></article>
       </div>
-    </section>
+    </div></section>
 
-    <section class="section result-section" id="result">
-      <div class="container result-grid">
-        <div class="result-sticky reveal">
-          <div class="section-kicker light">Результат</div>
-          <h2>Не просто аудит.<br><em>План сильной карточки.</em></h2>
-          <p>Получаете конкретный документ, с которым можно сразу работать самостоятельно или передать дизайнеру, копирайтеру и менеджеру маркетплейса.</p>
-          <a class="button button-lime" href="#diagnostic">Получить диагностику</a>
-        </div>
-        <div class="result-list">
-          <article class="result-item reveal"><span>01</span><div><h3>Честный диагноз</h3><p>Что уже работает, где карточка теряет внимание и какие проблемы важнее исправить первыми.</p></div></article>
-          <article class="result-item reveal"><span>02</span><div><h3>Разбор каждого изображения</h3><p>Миниатюра, задача изображения, что помогает, что мешает и какое изменение требуется.</p></div></article>
-          <article class="result-item reveal"><span>03</span><div><h3>Новая логика серии</h3><p>Последовательность изображений от первого контакта с товаром до снятия сомнений перед покупкой.</p></div></article>
-          <article class="result-item reveal"><span>04</span><div><h3>Работа с отзывами</h3><p>Сильные сигналы, проблемные темы, примеры ответов и ограничения рекламных обещаний.</p></div></article>
-          <article class="result-item reveal"><span>05</span><div><h3>Приоритетный план</h3><p>Понятный порядок действий: что исправить сейчас, что усилить после и что не заявлять без подтверждений.</p></div></article>
-          <article class="result-item result-download reveal"><span>PDF</span><div><h3>Готовый отчёт Card 360°</h3><p>Структурированный PDF с выводами, доказательствами и конкретными решениями.</p></div><b>14+ страниц</b></article>
-        </div>
+    <section class="section result-section" id="result"><div class="container result-grid">
+      <div class="result-sticky reveal"><div class="section-kicker light" data-i18n="resultKicker">Результат</div><h2 data-i18n-html="resultTitle">Не просто аудит.<br><em>План сильной карточки.</em></h2><p data-i18n="resultText">Получаете конкретный документ, с которым можно сразу работать самостоятельно или передать дизайнеру, копирайтеру и менеджеру маркетплейса.</p><div class="result-buttons"><a class="button button-lime" href="#diagnostic" data-i18n="resultCta">Получить диагностику</a><a class="text-link" href="sample-report.pdf" target="_blank" rel="noopener" data-i18n="sampleCta">Посмотреть пример PDF</a></div></div>
+      <div class="result-list">
+        <article class="result-item reveal"><span>01</span><div><h3 data-i18n="result1Title">Честный диагноз</h3><p data-i18n="result1Text">Что уже работает, где карточка теряет внимание и какие проблемы важнее исправить первыми.</p></div></article>
+        <article class="result-item reveal"><span>02</span><div><h3 data-i18n="result2Title">Разбор каждого изображения</h3><p data-i18n="result2Text">Миниатюра, задача изображения, что помогает, что мешает и какое изменение требуется.</p></div></article>
+        <article class="result-item reveal"><span>03</span><div><h3 data-i18n="result3Title">Новая логика серии</h3><p data-i18n="result3Text">Последовательность изображений от первого контакта с товаром до снятия сомнений перед покупкой.</p></div></article>
+        <article class="result-item reveal"><span>04</span><div><h3 data-i18n="result4Title">Работа с отзывами</h3><p data-i18n="result4Text">Сильные сигналы, проблемные темы, примеры ответов и ограничения рекламных обещаний.</p></div></article>
+        <article class="result-item reveal"><span>05</span><div><h3 data-i18n="result5Title">Приоритетный план</h3><p data-i18n="result5Text">Понятный порядок действий: что исправить сейчас, что усилить после и что не заявлять без подтверждений.</p></div></article>
+        <a class="result-item result-download reveal" href="sample-report.pdf" target="_blank" rel="noopener"><span>PDF</span><div><h3 data-i18n="resultPdfTitle">Пример отчёта Card 360°</h3><p data-i18n="resultPdfText">Откройте настоящий демонстрационный PDF с выводами, доказательствами и конкретными решениями.</p></div><b data-i18n="openPdf">Открыть</b></a>
       </div>
-    </section>
+    </div></section>
 
-    <section class="section" id="process">
-      <div class="container">
-        <div class="section-heading compact reveal">
-          <div><div class="section-kicker">Простой процесс</div><h2>От ссылки до плана действий</h2></div>
-        </div>
-        <div class="process-line">
-          <article class="process-step reveal"><span>1</span><h3>Вы даёте ссылку</h3><p>Wildberries или Ozon. Никаких таблиц и долгих анкет.</p></article>
-          <article class="process-step reveal delay-1"><span>2</span><h3>Мы собираем факты</h3><p>Изображения, характеристики, отзывы и данные карточки.</p></article>
-          <article class="process-step reveal delay-2"><span>3</span><h3>Находим потери</h3><p>Сопоставляем обещания продавца с тем, что видит покупатель.</p></article>
-          <article class="process-step reveal"><span>4</span><h3>Вы получаете отчёт</h3><p>Диагноз, рекомендации и план усиления карточки.</p></article>
-        </div>
-      </div>
-    </section>
+    <section class="section" id="process"><div class="container"><div class="section-heading compact reveal"><div><div class="section-kicker" data-i18n="processKicker">Простой процесс</div><h2 data-i18n="processTitle">От ссылки до плана действий</h2></div></div><div class="process-line">
+      <article class="process-step reveal"><span>1</span><h3 data-i18n="step1Title">Вы даёте ссылку</h3><p data-i18n="step1Text">Wildberries или Ozon. Никаких таблиц и долгих анкет.</p></article>
+      <article class="process-step reveal delay-1"><span>2</span><h3 data-i18n="step2Title">Мы собираем факты</h3><p data-i18n="step2Text">Изображения, характеристики, отзывы и данные карточки.</p></article>
+      <article class="process-step reveal delay-2"><span>3</span><h3 data-i18n="step3Title">Находим потери</h3><p data-i18n="step3Text">Сопоставляем обещания продавца с тем, что видит покупатель.</p></article>
+      <article class="process-step reveal"><span>4</span><h3 data-i18n="step4Title">Вы получаете отчёт</h3><p data-i18n="step4Text">Диагноз, рекомендации и план усиления карточки.</p></article>
+    </div></div></section>
 
-    <section class="section audience-section">
-      <div class="container audience-grid">
-        <div class="audience-copy reveal">
-          <div class="section-kicker light">Для продавцов из любой страны</div>
-          <h2>Русская локализация, которой доверяют</h2>
-          <p>Отдельно проверяем язык карточки: грамматику, естественность формулировок, машинный перевод и соответствие требованиям российского покупателя.</p>
-        </div>
-        <div class="language-card reveal delay-1">
-          <small>ПРИМЕР ИСПРАВЛЕНИЯ</small>
-          <div class="language-row bad"><span>Было</span><p>Главный изображение перегружен</p></div>
-          <div class="language-row good"><span>Стало</span><p>Главное изображение перегружено</p></div>
-          <div class="language-note"><i></i><p>Исправляем не только слова, но и смысл всей рекомендации.</p></div>
-        </div>
-      </div>
-    </section>
+    <section class="section audience-section"><div class="container audience-grid"><div class="audience-copy reveal"><div class="section-kicker light" data-i18n="audienceKicker">Для продавцов из любой страны</div><h2 data-i18n="audienceTitle">Русская локализация, которой доверяют</h2><p data-i18n="audienceText">Проверяем грамматику, естественность формулировок, машинный перевод и соответствие ожиданиям российского покупателя. Особенно полезно продавцам из Китая, которые выходят на Wildberries и Ozon.</p></div><div class="language-card reveal delay-1"><small data-i18n="exampleLabel">ПРИМЕР ИСПРАВЛЕНИЯ</small><div class="language-row bad"><span data-i18n="before">Было</span><p data-i18n="badExample">Главный изображение перегружен</p></div><div class="language-row good"><span data-i18n="after">Стало</span><p data-i18n="goodExample">Главное изображение перегружено</p></div><div class="language-note"><i></i><p data-i18n="languageNote">Исправляем не только слова, но и смысл всей рекомендации.</p></div></div></div></section>
 
-    <section class="section next-section">
-      <div class="container next-card reveal">
-        <div>
-          <div class="section-kicker">Следующий этап</div>
-          <h2>Сначала диагноз.<br>Потом — новая карточка.</h2>
-        </div>
-        <p>После диагностики можно перейти к реализации: подготовить тексты, техническое задание и новую визуальную серию. Но сначала мы выясняем, что действительно нужно изменить.</p>
-      </div>
-    </section>
+    <section class="section faq-section" id="faq"><div class="container"><div class="section-heading compact reveal"><div><div class="section-kicker" data-i18n="faqKicker">Частые вопросы</div><h2 data-i18n="faqTitle">Перед началом диагностики</h2></div></div><div class="faq-list">
+      <details class="faq-item reveal"><summary data-i18n="faq1Q">Нужен доступ к кабинету продавца?</summary><p data-i18n="faq1A">Нет. Для первичной диагностики используем только открытые данные карточки.</p></details>
+      <details class="faq-item reveal"><summary data-i18n="faq2Q">Что я получу?</summary><p data-i18n="faq2A">PDF-отчёт: диагноз, разбор изображений и отзывов, позиционирование, новая логика серии и приоритетный план.</p></details>
+      <details class="faq-item reveal"><summary data-i18n="faq3Q">Сколько занимает работа?</summary><p data-i18n="faq3A">Срок сообщаем до начала работы после проверки карточки и доступного объёма данных.</p></details>
+      <details class="faq-item reveal"><summary data-i18n="faq4Q">Вы сами меняете карточку?</summary><p data-i18n="faq4A">Нет. Сначала вы получаете диагноз и принимаете решение. Реализация новой карточки — отдельный следующий этап.</p></details>
+    </div></div></section>
 
-    <section class="final-cta">
-      <div class="container final-inner reveal">
-        <div class="final-mark" aria-hidden="true"><i></i><i></i><i></i></div>
-        <div>
-          <div class="section-kicker light">Лаборатория продаж</div>
-          <h2>Узнайте, что мешает<br>вашей карточке продавать</h2>
-        </div>
-        <a class="button button-lime" href="#diagnostic">Вставить ссылку</a>
-      </div>
-    </section>
+    <section class="section next-section"><div class="container next-card reveal"><div><div class="section-kicker" data-i18n="nextKicker">Следующий этап</div><h2 data-i18n-html="nextTitle">Сначала диагноз.<br>Потом — новая карточка.</h2></div><p data-i18n="nextText">После диагностики можно перейти к реализации: подготовить тексты, техническое задание и новую визуальную серию. Но сначала мы выясняем, что действительно нужно изменить.</p></div></section>
+    <section class="final-cta"><div class="container final-inner reveal"><div class="final-mark" aria-hidden="true"><i></i><i></i><i></i></div><div><div class="section-kicker light" data-i18n="brand">Лаборатория продаж</div><h2 data-i18n-html="finalTitle">Узнайте, что мешает<br>вашей карточке продавать</h2><div class="direct-contacts"><a href="mailto:info@real-plus.org">info@real-plus.org</a><a href="tel:+79933360305">+7 993 336 03 05</a></div></div><a class="button button-lime" href="#diagnostic" data-i18n="finalCta">Вставить ссылку</a></div></section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Лаборатория продаж</span></a>
-      <p>Карточка 360° · Диагностика и усиление карточек товаров</p>
-      <p>© <span id="year"></span></p>
-    </div>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span data-i18n="brand">Лаборатория продаж</span></a><p data-i18n="footerText">Карточка 360° · Диагностика и усиление карточек товаров</p><div class="footer-links"><a href="mailto:info@real-plus.org">info@real-plus.org</a><a href="tel:+79933360305">+7 993 336 03 05</a><a href="sample-report.pdf" target="_blank" rel="noopener" data-i18n="footerSample">Пример отчёта</a><a href="privacy.html" data-i18n="footerPrivacy">Политика данных</a><span>© <span id="year"></span></span></div></div></footer>
+  <script src="config.js"></script><script src="script.js"></script>
 </body>
 </html>
